@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .div{
+            background-color: cornflowerblue;
+            width: 600px;
+            height:500px;
+            border: 2px solid cornflowerblue;
+            border-radius: 30px;
+        }
+        .div h2{
+            margin-top: 60px;
+            font-size: 50px;
+            text-shadow: 10px 10px 10px blue;
+            color: white;
+        }
+        .div button{
+            background-color: white;
+            box-shadow: 10px 10px 10px blue;
+            width: 150px;
+            height: 50px;
+            border: 2px solid white;
+            border-radius: 20px;
+            margin-top: 40px;
+        }
+        body{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            margin-top: 150px;
+        }
+    </style>
+</head>
+<body>
+ <div class="div">
+    <h2>Counter:  <span id="count">0</span></h2>
+    <button id="btn" onclick="encrement()">Encrement</button>
+    <br><br>
+    <button id="btn1" onclick="decrement()">Decrement</button>
+    <br><br>
+    <button id="btn2" onclick="reset()">Reset</button>
+</div>
+    <script>
+        let count =0
+        function encrement(){
+            count++;
+            document.getElementById("count").innerText=count;
+        }
+        function decrement(){
+            count--;
+            document.getElementById("count").innerText=count;
+        }
+        function reset(){
+            document.getElementById("count").innerText=0;
+        }
+
+
+
+    </script>
+</body>
+</html>
